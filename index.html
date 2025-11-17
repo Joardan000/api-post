@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>404 NOT FOUND</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body>
+<form class="flex flex-wrap  justify-center gap-4 p-5 rounded-[12px] shadow-lg shadow-gray-300 m-5" id="myForm">
+    <input class="border drop-shadow-xl border-sky-400 p-2 rounded-[6px] w-full outline-none cursor-pointer transform transition duration-200 ease-out hover:scale-[1.01] hover:translate-y-[-5px] hover:shadow-lg hover:shadow-cyan-500/50"
+           id="title" type="text" placeholder="title">
+    <input class="border drop-shadow-xl border-sky-400 p-2 rounded-[6px] w-full outline-none cursor-pointer transform transition duration-200 ease-out hover:scale-[1.01] hover:translate-y-[-5px] hover:shadow-lg hover:shadow-cyan-500/50"
+           id="description" type="text" placeholder="description">
+    <input class="border drop-shadow-xl border-sky-400 p-2 rounded-[6px] w-full outline-none cursor-pointer transform transition duration-200 ease-out hover:scale-[1.01] hover:translate-y-[-5px] hover:shadow-lg hover:shadow-cyan-500/50"
+           id="image_url" type="text" placeholder="image_url">
+    <select class="border drop-shadow-xl border-sky-400 p-2 rounded-[6px] w-full outline-none cursor-pointer transform transition duration-200 ease-out hover:scale-[1.01] hover:translate-y-[-5px] hover:shadow-lg hover:shadow-cyan-500/50" id="category">
+        <option>electronics</option>
+        <option>clothing</option>
+        <option>books</option>
+        <option>home</option>
+        <option>other</option>
+    </select>
+    <select class="border drop-shadow-xl border-sky-400 p-2 rounded-[6px] w-full outline-none cursor-pointer transform transition duration-200 ease-out hover:scale-[1.01] hover:translate-y-[-5px] hover:shadow-lg hover:shadow-cyan-500/50" id="condition">
+        <option>new</option>
+        <option>used</option>
+        <option>broken</option>
+    </select>
+    <button class="border drop-shadow-xl drop-shadow-xl border-sky-400 p-2 rounded-[6px] w-full text-white bg-sky-400 cursor-pointer transform transition duration-200 ease-out hover:scale-[1.01] hover:translate-y-[-5px] hover:shadow-lg hover:shadow-cyan-500/50"
+            type="submit">Submit
+    </button>
+</form>
+<!--<div id="loader" class="font-bold text-2xl flex justify-center">Loading...</div>-->
+<div class="w-full flex justify-center flex-wrap gap-5 mt-[100px]" id="wrapper"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
